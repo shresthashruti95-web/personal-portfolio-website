@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shruti Shrestha | IT student in Kathmandu</title>
+  <meta name="description" content="Portfolio of Shruti Shrestha, a Bachelor of Information Technology student in Kathmandu with an interest in video, visual storytelling and art.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="#home">Shruti Shrestha</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#journey">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero wrap">
+      <div>
+        <h1>Hi, I’m Shruti. I’m learning to build things and tell stories with them.</h1>
+        <p class="lead">I study Information Technology in Kathmandu, and I enjoy video editing, digital content and drawing.</p>
+        <p class="actions">
+          <a class="button" href="#contact">Get in touch</a>
+          <a class="button ghost" href="#journey">See my education</a>
+        </p>
+      </div>
+      <figure class="portrait">
+        <img src="shruti.jpg" width="855" height="1280" alt="Shruti Shrestha in a blue sweater, smiling beside a sunlit window">
+      </figure>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div class="prose">
+          <p>I’m a first-year Bachelor of Information Technology (BIT) student with interests in technology, creativity and digital media.</p>
+          <p>Right now I’m building my foundation in IT while developing my communication, leadership and beginner-level video editing skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="journey">
+      <div class="wrap">
+        <h2>Education</h2>
+        <p class="hint">Drag the playhead or pick a clip to move through my studies.</p>
+
+        <div class="editor">
+          <div class="ruler" aria-hidden="true"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+          <div class="track">
+            <button type="button" class="clip" data-clip="0" aria-pressed="false">SEE</button>
+            <button type="button" class="clip" data-clip="1" aria-pressed="false">+2 Science</button>
+            <button type="button" class="clip" data-clip="2" aria-pressed="true">BIT</button>
+            <div class="playhead" aria-hidden="true"></div>
+          </div>
+          <input id="scrub" type="range" min="0" max="100" value="90" aria-label="Move through education timeline">
+        </div>
+
+        <div class="details" aria-live="polite">
+          <article data-detail="0">
+            <h3>Secondary Education Examination (SEE)</h3>
+            <p>Pinnacle Scholars’ Academy, Kalanki, Kathmandu</p>
+            <p>2022 to 2023, GPA 3.85</p>
+          </article>
+          <article data-detail="1">
+            <h3>Higher Secondary (+2), Science with Computer Science</h3>
+            <p>Kathmandu Model Secondary School, Bagbazar, Kathmandu</p>
+            <p>2023 to 2025, GPA 3.53</p>
+          </article>
+          <article data-detail="2">
+            <h3>Bachelor of Information Technology (BIT)</h3>
+            <p>Model Institute of Technology (MIT College), Bagbazar, affiliated with International American University</p>
+            <p>2025 to present</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap block">
+      <h2>Skills</h2>
+      <div class="cols">
+        <div>
+          <h3>Academic and technical</h3>
+          <ul class="list">
+            <li>Microsoft Word, Excel and PowerPoint</li>
+            <li>Computer fundamentals (basic)</li>
+            <li>C programming (introductory)</li>
+            <li>HTML and CSS (learning)</li>
+            <li>Internet research and documentation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Creative</h3>
+          <ul class="list">
+            <li>Video editing (beginner)</li>
+            <li>Visual storytelling</li>
+            <li>Digital content creation</li>
+            <li>Drawing and art</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="certs-title">Certificates from the Career Service Center Skill Lab</h3>
+      <ul class="tags">
+        <li>AI and Prompt Engineering</li>
+        <li>Communication Skills</li>
+        <li>Leadership Basics</li>
+        <li>Project Management</li>
+        <li>Content Writing Basics</li>
+      </ul>
+    </section>
+
+    <section id="leadership" class="band">
+      <div class="wrap split">
+        <h2>Leadership</h2>
+        <div class="prose">
+          <h3>House Captain at school</h3>
+          <ul>
+            <li>Led and coordinated a group of about 80 students</li>
+            <li>Helped organise school events and activities</li>
+            <li>Promoted teamwork, discipline and participation</li>
+            <li>Developed my communication and leadership skills</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Let’s talk</h2>
+        <p>I’m based in Bagbazar, Kathmandu, Nepal.</p>
+        <p class="email"><a href="mailto:shresthashruti95@gmail.com">shresthashruti95@gmail.com</a></p>
+        <p class="actions">
+          <button type="button" class="button" id="copy">Copy email</button>
+          <a class="button ghost" href="tel:+9779861444588">Call +977 986-1444588</a>
+          <a class="button ghost" href="https://www.linkedin.com/in/shruti-shrestha-77bb82374" target="_blank" rel="noopener">Open LinkedIn</a>
+        </p>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year">2026</span> Shruti Shrestha</footer>
+  <script src="script.js"></script>
+</body>
+</html>
